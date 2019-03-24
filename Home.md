@@ -1,1 +1,1 @@
-Welcome to the server wiki!
+Checkout further information on SugoiJS [Official documentation](wiki.sugoijs.com)
