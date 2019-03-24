@@ -1,1 +1,0 @@
-Checkout further information on SugoiJS [Official documentation](wiki.sugoijs.com)
